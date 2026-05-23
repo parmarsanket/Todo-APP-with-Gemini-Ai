@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Todo App",
+  "description": "A beautifully designed, feature-rich Modern Material 3 Todo Application with dynamic progress metrics, task search, categories, and custom priority levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

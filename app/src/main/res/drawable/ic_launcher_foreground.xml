@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded Accent Backdrop for the icon center card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 36,32 h 36 a 8,8 0 0 1 8,8 v 36 a 8,8 0 0 1 -8,8 H 36 a 8,8 0 0 1 -8,-8 V 40 a 8,8 0 0 1 8,-8 Z" />
+    <!-- Checkmark drawn elegantly inside -->
+    <path
+        android:pathData="M 44,54 L 50.5,60.5 L 63.5,46.5"
+        android:strokeColor="#3B5249"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
